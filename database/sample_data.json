@@ -1,0 +1,308 @@
+{
+ "retailers": [
+  {
+   "id": 1,
+   "name": "Shree Agro Traders",
+   "contact": "9876543210",
+   "address": "Hubballi"
+  },
+  {
+   "id": 2,
+   "name": "Kisan Fertilizers",
+   "contact": "9876543211",
+   "address": "Dharwad"
+  },
+  {
+   "id": 3,
+   "name": "Balaji Agro Center",
+   "contact": "9876543212",
+   "address": "Belagavi"
+  },
+  {
+   "id": 4,
+   "name": "Ganesh Traders",
+   "contact": "9876543213",
+   "address": "Haveri"
+  },
+  {
+   "id": 5,
+   "name": "Ravi Agro Center",
+   "contact": "9876543214",
+   "address": "Gadag"
+  },
+  {
+   "id": 6,
+   "name": "Sai Krupa Fertilizers",
+   "contact": "9876543215",
+   "address": "Bagalkot"
+  },
+  {
+   "id": 7,
+   "name": "Vijay Agro Traders",
+   "contact": "9876543216",
+   "address": "Koppal"
+  },
+  {
+   "id": 8,
+   "name": "Basaveshwar Agro Center",
+   "contact": "9876543217",
+   "address": "Vijayapura"
+  },
+  {
+   "id": 9,
+   "name": "Om Sai Fertilizers",
+   "contact": "9876543218",
+   "address": "Ranebennur"
+  },
+  {
+   "id": 10,
+   "name": "Shiv Agro Traders",
+   "contact": "9876543219",
+   "address": "Davanagere"
+  }
+ ],
+ "fertilizers": [
+  {
+   "id": 101,
+   "code": "MDH-DAP",
+   "name": "Mahadhan DAP (Chetak)",
+   "weight": "50 kg",
+   "combination": "18:46:0",
+   "reorderLevel": 100,
+   "stock": 200
+  },
+  {
+   "id": 102,
+   "code": "MDH-102626",
+   "name": "Mahadhan 10:26:26",
+   "weight": "50 kg",
+   "combination": "10:26:26",
+   "reorderLevel": 100,
+   "stock": 150
+  },
+  {
+   "id": 103,
+   "code": "MDH-123216",
+   "name": "Mahadhan 12:32:16",
+   "weight": "50 kg",
+   "combination": "12:32:16",
+   "reorderLevel": 100,
+   "stock": 180
+  },
+  {
+   "id": 104,
+   "code": "MDH-161616",
+   "name": "Mahadhan 16:16:16",
+   "weight": "50 kg",
+   "combination": "16:16:16",
+   "reorderLevel": 100,
+   "stock": 120
+  },
+  {
+   "id": 105,
+   "code": "MDH-2020013",
+   "name": "Mahadhan 20:20:0:13",
+   "weight": "50 kg",
+   "combination": "20:20:0:13",
+   "reorderLevel": 100,
+   "stock": 90
+  },
+  {
+   "id": 106,
+   "code": "MDH-MOP",
+   "name": "Mahadhan MOP (Potash)",
+   "weight": "50 kg",
+   "combination": "0:0:60",
+   "reorderLevel": 100,
+   "stock": 75
+  },
+  {
+   "id": 107,
+   "code": "MDH-UREA",
+   "name": "Mahadhan Urea",
+   "weight": "45 kg",
+   "combination": "46:0:0",
+   "reorderLevel": 100,
+   "stock": 250
+  },
+  {
+   "id": 108,
+   "code": "MDH-SSP",
+   "name": "Mahadhan SSP",
+   "weight": "50 kg",
+   "combination": "0:16:0",
+   "reorderLevel": 100,
+   "stock": 60
+  },
+  {
+   "id": 109,
+   "code": "MDH-143514",
+   "name": "Mahadhan 14:35:14",
+   "weight": "50 kg",
+   "combination": "14:35:14",
+   "reorderLevel": 100,
+   "stock": 140
+  },
+  {
+   "id": 110,
+   "code": "MDH-191919",
+   "name": "Mahadhan 19:19:19",
+   "weight": "25 kg",
+   "combination": "19:19:19",
+   "reorderLevel": 100,
+   "stock": 100
+  }
+ ],
+ "bills": [
+  {
+   "id": 1001,
+   "date": "2026-12-01",
+   "total": 13500.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 101,
+     "qty": 10,
+     "rate": 1350.0,
+     "amount": 13500.0,
+     "retailerId": 1
+    }
+   ]
+  },
+  {
+   "id": 1002,
+   "date": "2026-12-02",
+   "total": 18150.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 102,
+     "qty": 10,
+     "rate": 1815.0,
+     "amount": 18150.0,
+     "retailerId": 2
+    }
+   ]
+  },
+  {
+   "id": 1003,
+   "date": "2026-12-03",
+   "total": 10272.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 103,
+     "qty": 6,
+     "rate": 1712.0,
+     "amount": 10272.0,
+     "retailerId": 3
+    }
+   ]
+  },
+  {
+   "id": 1004,
+   "date": "2026-12-04",
+   "total": 9000.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 104,
+     "qty": 5,
+     "rate": 1800.0,
+     "amount": 9000.0,
+     "retailerId": 4
+    }
+   ]
+  },
+  {
+   "id": 1005,
+   "date": "2026-12-05",
+   "total": 13000.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 105,
+     "qty": 10,
+     "rate": 1300.0,
+     "amount": 13000.0,
+     "retailerId": 5
+    }
+   ]
+  },
+  {
+   "id": 1006,
+   "date": "2026-12-06",
+   "total": 8555.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 106,
+     "qty": 5,
+     "rate": 1711.0,
+     "amount": 8555.0,
+     "retailerId": 6
+    }
+   ]
+  },
+  {
+   "id": 1007,
+   "date": "2026-12-07",
+   "total": 9200.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 107,
+     "qty": 10,
+     "rate": 920.0,
+     "amount": 9200.0,
+     "retailerId": 7
+    }
+   ]
+  },
+  {
+   "id": 1008,
+   "date": "2026-12-08",
+   "total": 6840.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 108,
+     "qty": 6,
+     "rate": 1140.0,
+     "amount": 6840.0,
+     "retailerId": 8
+    }
+   ]
+  },
+  {
+   "id": 1009,
+   "date": "2026-12-09",
+   "total": 17120.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 109,
+     "qty": 10,
+     "rate": 1712.0,
+     "amount": 17120.0,
+     "retailerId": 9
+    }
+   ]
+  },
+  {
+   "id": 1010,
+   "date": "2026-12-10",
+   "total": 10800.0,
+   "outwardId": null,
+   "items": [
+    {
+     "fertilizerId": 110,
+     "qty": 4,
+     "rate": 2700.0,
+     "amount": 10800.0,
+     "retailerId": 10
+    }
+   ]
+  }
+ ]
+}
